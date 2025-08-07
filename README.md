@@ -1,4 +1,4 @@
-# Appareals Backend
+# Docker Backend
 
 This is the backend service for the Appareals application, built with Node.js, Express, and MongoDB.
 
@@ -14,8 +14,8 @@ This is the backend service for the Appareals application, built with Node.js, E
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Azharbhuj123/appareals-backend.git
-cd appareals-backend
+git clone https://github.com/Azharbhuj123/Docker-backend.git
+cd Docker-backend
 ```
 
 ### 2. Install dependencies
@@ -52,13 +52,13 @@ The server will start with nodemon, which automatically restarts the server when
 ### 1. Build the Docker image
 
 ```bash
-docker build -t appareals-backend .
+docker build -t [dcker image name] .
 ```
 
 ### 2. Run the container
 
 ```bash
-docker run -p 3000:3000 --env-file .env appareals-backend
+docker run -p 3000:3000 --env-file .env [dcker image name]
 ```
 
 ### Using Docker Compose (recommended)
